@@ -17,20 +17,41 @@ implies a ceiling on segmental F1 that the measurement does not support. The com
 
 The historical `v2.0.1` tag and the frozen numerical results remain unchanged.
 The later `main` updates expose an **opt-in** background-masked transition
-estimator and add synthetic regression tests. The frozen `transition_matrix()`,
-the default pipeline, `configs/default.json`, and the reported A/P/S scores are
-not changed. No new model training, DEV effect estimate, or official-test inference
-was performed as part of this code/documentation correction.
+estimator and add synthetic regression tests pinning both estimators. The frozen
+`transition_matrix()`, the default pipeline, `configs/default.json`, and the
+reported A/P/S scores are not changed.
 
-The known defect is now described precisely: a background label `-1` can
-index the last row **or** the last column of the transition matrix. Even though
-all arms use the same matrix, its effect on their *difference* has not been
-quantified. The proposed DEV-only sensitivity procedure, evidence prerequisites
-and reporting restrictions are in
-[docs/DECODER_SENSITIVITY.md](docs/DECODER_SENSITIVITY.md).
-The added synthetic tests must be executed in a checked-out environment before
-claiming they passed; this update does not label any corrected-decoder results
-as `REPRODUCED`.
+The defect is now described precisely: a background label `-1` can index the last
+row **or** the last column of the transition matrix. Because all arms share the
+matrix, the defect does not cancel by construction, and the question was left open
+in the previous version of this file.
+
+**It has since been measured — on the development pool only.** The same A/P
+posteriors were decoded with four estimators, changing nothing else: the frozen
+matrix (F), a background-skipping variant (M), a bridged variant estimated globally
+(G) and the per-fold bridged estimator the development protocol actually used (H).
+The paired difference P − A is +3.12, +2.77, +1.76 and +1.76 pp respectively,
+positive in 17 of 17 folds in all four conditions. The frozen estimator inflates the
+contrast by 1.35 pp on that pool — 0.41 pp the defect, 0.94 pp the choice of repair.
+
+Three statements bound that result.
+
+* It is `POST_HOC_DEV`. It was not preregistered, it changes no published number, and
+  it is descriptive: 51 (fold, seed) cells are correlated, so no interval and no
+  p-value is attached.
+* There is **no test-side value** under any estimator other than the frozen one, and
+  none can be produced: the 37 episodes were decoded once and the holdout is consumed.
+* The regenerated development posteriors reproduce the frozen development scores to
+  0.0000 per cell for arm A and 0.0041 at worst for arm P. That is score-level
+  reproduction in a fixed environment, not evidence that the historical weight files
+  are identical — they were not retained.
+
+The protocol, the evidence it rests on, the results and the reporting restrictions are in
+[docs/DECODER_SENSITIVITY.md](docs/DECODER_SENSITIVITY.md). The audit scripts are
+part of the project's development record rather than this repository, because they
+need the corpus and 554 MB of intermediate posteriors; nothing in the existing
+`results/*.json` was recomputed, and no corrected-decoder result is labelled
+`REPRODUCED`.
 
 ---
 
@@ -166,6 +187,9 @@ the layout the frozen scoring program used. Exit code 0 means the rebuild is ide
 | cell/episode aggregation, bootstrap, decision rule | REPRODUCED |
 | training, test inference, per-class and pooled scores | FROZEN_VERIFIED |
 | grid censoring, long-`Release` confusion | FROZEN_VERIFIED |
+| development decoder sensitivity (four transition matrices) | POST_HOC_DEV — measured once on the development pool, outside this repository; summary in [docs/DECODER_SENSITIVITY.md](docs/DECODER_SENSITIVITY.md) |
 | `legacy/context_study/` results | REPORTED_ONLY — archived, not reproduced by this code, not part of the current claim |
 
 No result in this repository is labelled REPRODUCED unless it was recomputed here and matched.
+The development sensitivity is not a reproduction of anything: it is a new measurement on a
+pool that was already used, and it is labelled accordingly.

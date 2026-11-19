@@ -65,6 +65,16 @@ the effect.
 the same 17 objects as the training data. There is no claim of cross-day, cross-session or
 cross-embodiment generalisation, and no claim of a new algorithm.
 
+**The number is conditional on the decoder.** It was produced by the frozen pipeline, whose
+transition matrix is estimated from timelines that include background frames. Re-decoding the
+same development posteriors with four estimators moves the paired difference between **+1.76 and
++3.12 pp**: the frozen estimator inflates it by **1.35 pp**, of which 0.41 pp is a known
+negative-index defect and 0.94 pp the choice between skipping background and bridging across it.
+The test-side value under any other estimator is **unknown** and cannot be obtained without
+reopening a consumed holdout, so no "corrected" test number exists — here or in the manuscript.
+Details, including what may and may not be said about it, are in
+[docs/DECODER_SENSITIVITY.md](docs/DECODER_SENSITIVITY.md).
+
 Full tables, per-class scores and the secondary diagnostics are in [docs/RESULTS.md](docs/RESULTS.md).
 
 ---
@@ -264,10 +274,13 @@ numbers.
    index (`Twist`). This contaminates the last transition-matrix **row or
    column**, depending on whether background is the source or destination.
    The original estimator remains the default, so published results are not
-   silently changed. The opt-in `transition_matrix_masked()` skips invalid
-   transitions, but its A/P impact is **not yet measured**. A shared decoder
-   does not guarantee that the error cancels in P−A. See
-   [docs/SCORING.md](docs/SCORING.md) and
+   silently changed. A shared decoder does not make the error cancel: on the
+   development pool it inflates P−A by 1.35 pp, and the same contrast ranges from
+   +1.76 to +3.12 pp across four estimators. The opt-in
+   `transition_matrix_masked()` is one of those four, not a substitute for the
+   published number — there is **no measured test-side value** under any
+   estimator other than the frozen one, and none can be produced from this
+   holdout. See [docs/SCORING.md](docs/SCORING.md) and
    [docs/DECODER_SENSITIVITY.md](docs/DECODER_SENSITIVITY.md).
 2. **Cells are equally weighted, not frame-weighted.** A one-frame visit counts as much as a
    ten-second one. The pooled score is reported alongside so the difference is visible.

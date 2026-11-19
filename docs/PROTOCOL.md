@@ -114,6 +114,15 @@ result is substituted for the published numbers. See
 [SCORING.md](SCORING.md#inherited-defects) and
 [DECODER_SENSITIVITY.md](DECODER_SENSITIVITY.md).
 
+**The development and confirmation pathways do not use the same estimator.** The exploratory
+development comparisons estimate the matrix per fold from training frames with background
+already removed, so a skill on either side of a background gap becomes adjacent and the pair is
+counted. The confirmation run estimates one matrix from the complete timelines, where `-1`
+survives into the count. Both paths call the same counting loop: what differed was the input
+frames, and the frozen text fixed the smoothing constant and the episode range without fixing
+the frame range. The difference is registered as a specification under-definition and its effect
+is measured, on the development pool, in [DECODER_SENSITIVITY.md](DECODER_SENSITIVITY.md).
+
 ---
 
 ## Seeds

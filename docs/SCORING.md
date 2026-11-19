@@ -169,8 +169,21 @@ numbers remain reproducible, and they are pinned by tests so that they cannot ch
    original behaviour pinned by tests. A separately named
    `transition_matrix_masked()` skips transitions whenever either label is outside
    `[0, n_classes)`. It is **opt-in**, post hoc, and not called in the official-test
-   pipeline. See [DECODER_SENSITIVITY.md](DECODER_SENSITIVITY.md). No corrected-decoder
-   A/P effect has been measured or validated here.
+   pipeline.
+
+   The question the pair of estimators raises — does the defect move the A/P contrast? — was
+   answered after the fact on the **development pool** and is reported as `POST_HOC_DEV`.
+   Decoding the same posteriors with four estimators gives a paired P − A of **+3.12 pp**
+   (frozen), **+2.77** (masked), **+1.76** (bridged, per fold) and **+1.76** (bridged,
+   global), positive in 17 of 17 folds throughout. The frozen estimator therefore inflates the
+   contrast by **1.35 pp** on that pool: 0.41 pp is the negative-index defect and 0.94 pp the
+   choice between skipping background and bridging across it.
+
+   Two limits are part of the finding. There is **no test-side value** under any other
+   estimator, and none can be produced from this holdout. And neither variant is the correct
+   decoder — a background-as-state or duration model was not fitted — so the defensible form
+   is a development range, never a "corrected" test number. See
+   [DECODER_SENSITIVITY.md](DECODER_SENSITIVITY.md).
 2. **Greedy matching.** A globally optimal assignment would accept a different set of pairs in
    ambiguous cases. No alternative was ever scored.
 3. **Object-level leave-one-out is not leave-one-domain-out.** In the development protocol one

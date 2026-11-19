@@ -164,5 +164,10 @@ a better readout.
 * No claim that the `Release` annotation is wrong. The long-segment behaviour is consistent with
   the annotation absorbing `Release` into `Grasp`; without a double-annotated subset it cannot
   be attributed to the annotator rather than to the model.
+* No claim that the effect survives a corrected decoder. Measured after the fact on the
+  development pool (`POST_HOC_DEV`), the same contrast ranges from **+1.76 to +3.12 pp** across
+  four transition estimators, and the frozen one inflates it by 1.35 pp. There is no test-side
+  value under any other estimator and none can be produced; see
+  [DECODER_SENSITIVITY.md](DECODER_SENSITIVITY.md).
 * No claim of a new algorithm. Decoupled readout retraining is established; the contribution is
   the pre-registered quantification and the measurement audit.
