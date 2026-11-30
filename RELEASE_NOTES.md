@@ -16,7 +16,7 @@ holdout are unchanged.
 | P1-2 | Added `evidence/grid/REFERENCE_GRID_MANIFEST.json` and `scripts/96_reference_grid_digest.py`: file SHA-256, canonical array digests and shape/count summary, without redistributing the grid or its `ALL` features. |
 | P2-1 | Corrected README run instructions: steps 3/4 create new JSON files and do not overwrite the frozen record. |
 | P2-2 | Fixed pooled TP/FP/FN in `docs/RESULTS.md` to the nearest-integer rounding of three-seed means, matching `results/paper_results.json`; documented that pooled F1 is the mean of seed F1 values. |
-| P2-3 | Corrected the manuscript working copy and `scripts/30_score.py` wording to "verified before labels were used for scoring". |
+| P2-3 | Corrected `scripts/30_score.py` wording to "verified before labels were used for scoring". A corrected manuscript **working copy** is kept outside the public candidate at `dev_postreview_v1/local_manuscript/`; the unpublished manuscript text is not included in this repository. |
 | P2-4 | Added the training-seed / `fold_seed + 1` naming mapping to `docs/PROTOCOL.md`. |
 | Housekeeping | Bumped local version metadata to 2.0.2; added `src/skillseg/evidence.py`, `tests/test_evidence.py`, evidence documentation; removed cache directories; kept `legacy/` as historical evidence. |
 
@@ -26,6 +26,10 @@ holdout are unchanged.
 * `python scripts/95_verify_evidence.py` → **ok**: 56/56 listed files match SHA-256 and size; 9 frozen scripts/specs and 17 published frozen artifacts match the freeze manifest; 6 redacted SEALED/prediction arrays are reported as absent by design; 37 per-episode rows and 24 all-seed improvements confirmed.
 * `python scripts/96_reference_grid_digest.py --reference <frozen grid> --check evidence/grid/REFERENCE_GRID_MANIFEST.json` → **ok**, no digest mismatches.
 * `python -m py_compile scripts/*.py src/skillseg/*.py` → ok.
+* A fresh `git clone` of the candidate was checked: all 56 evidence hashes still
+  match and `pytest -q -p no:cacheprovider` → 60 passed. Evidence files are
+  marked `-text` in `.gitattributes`, so CRLF normalisation cannot break the
+  freeze hashes.
 
 No training, no holdout scoring, no SEALED access, no frozen-result modification.
 
