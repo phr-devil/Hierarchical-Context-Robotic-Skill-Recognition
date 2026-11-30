@@ -11,6 +11,10 @@ artifacts/
 *.zip
 *.log
 
+# published score-side evidence is intentionally tracked
+!evidence/**/*.csv
+!evidence/**/*.log
+
 # python
 __pycache__/
 *.py[cod]

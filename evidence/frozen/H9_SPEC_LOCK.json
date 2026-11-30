@@ -1,0 +1,231 @@
+{
+ "spec_sha256": "b0883089b22709240731820f0eb640cf9d07053d8aeb522cc59fa5ce5978a8aa",
+ "created": "2026-11-11",
+ "status": "LOCKED_NOT_RUN",
+ "deps": {
+  "_crps_full_grid.npz": {
+   "sha256": "558ce18a16b9c79c837dd27bb1dbb988e3afb99686d72f9dcb0d85f7725562cc",
+   "bytes": 94367992
+  },
+  "_crps_probs.npz": {
+   "sha256": "1b1250df8c938475c04ae4f5325cffe115f2dd61b752432b18f1d9a5b8a2a794",
+   "bytes": 18136668
+  },
+  "_crps_objects.npz": {
+   "sha256": "89ced69709069b73a4d36b4ead6afdc0b356529f0bcf199c7191a836fcbb94ef",
+   "bytes": 43134
+  },
+  "_crps_objects.json": {
+   "sha256": "7f63d687afb9ca982425712161ea0617b81925ed69884c72016669a5f85aa6cc",
+   "bytes": 45878
+  },
+  "_crps_common.py": {
+   "sha256": "b4f408eea572ed79aaa850a01b7a137efbc47a83da223eab5b3e284eba708d44",
+   "bytes": 14044
+  },
+  "dev_revalidation_v1/dev_common.py": {
+   "sha256": "821180d75a069f17f7ccd635611323edb035876e8543f50a038eb8815be23b05",
+   "bytes": 16741
+  },
+  "dev_revalidation_v1/run_r3.py": {
+   "sha256": "0d2dcc666628f5514fdda140ff95ef9a66448cad5b656978a901f41c5f630ccc",
+   "bytes": 8467
+  },
+  "dev_context_increment_v1/run_s4_supp.py": {
+   "sha256": "29b7c08df113faf484f41e001d8df7a5246cb3a0a6002955b24e24adee4d1ab6",
+   "bytes": 4421
+  },
+  "dev_context_increment_v1/results/s4_supp.jsonl": {
+   "sha256": "0fcc26ef82b6253af806d48648e2be87815d0c3da20ae8ba1351d4ee87b15f78",
+   "bytes": 661458
+  },
+  "REASSEMBLE/splits/train_split1.txt": {
+   "sha256": "18f48738a11300ffb49f96733cbd0a47e550a1ed7eb4e29736477e45edd1afd8",
+   "bytes": 2220
+  },
+  "REASSEMBLE/splits/test_split1.txt": {
+   "sha256": "2f88ff557e741c2ca8b48048659d3bb51e3b95ca35ff352425c3c4686e1de881",
+   "bytes": 740
+  },
+  "dev_revalidation_v1/cache/X_all.npy": {
+   "sha256": "911aac9c17082d5e2641769da4a4a940e81c4a70ff213304f14b7901e0f0ca81",
+   "bytes": 801148448
+  },
+  "dev_timealign_v1/results/segs.npz": {
+   "sha256": "4b706f5db27b3bd2f28b91912730046b031f6fd32b5ebfd266ad011928cd5d60",
+   "bytes": 110543
+  },
+  "dev_h9_v1/h9_common.py": {
+   "sha256": "2eec8f396eed47168bf39eda57c8a2b3525c909493a98c7571f5460850028300",
+   "bytes": 22508
+  },
+  "dev_h9_v1/h9_step0_selftest.py": {
+   "sha256": "8a9a8b32ee8c898fcfc8eaedf244fa6cf018ec0464ffdde7b6c82dac8cb627d5",
+   "bytes": 3905
+  },
+  "dev_h9_v1/h9_step0b_selftest_secondary.py": {
+   "sha256": "1a2fdcf18dcf63f6f4594689f10babc35693afbd60c2f5653f867e5f3e7fa195",
+   "bytes": 3450
+  },
+  "dev_h9_v1/h9_s2s3_devref.py": {
+   "sha256": "9e3ed3073fb98bc8d657691d6d6cb2b2ae0e9750f22f5b5050f04c80aae3105d",
+   "bytes": 4933
+  },
+  "dev_h9_v1/h9_step1_sealed_grid.py": {
+   "sha256": "fff9e3a80eca4f6f1357bfd5dfbcfb273fbdeeec66361c9c0927a413f0aade42",
+   "bytes": 4383
+  },
+  "dev_h9_v1/h9_step2_train_predict.py": {
+   "sha256": "bc4e4a6128fa8f729bd0201a2e365bec2ec1cb4f37ba81e2f36aead6b558bfe2",
+   "bytes": 4708
+  },
+  "dev_h9_v1/h9_step3_score.py": {
+   "sha256": "4257c0cd3fc6a24cb8af687a03460c23fcd1ffb7eee5854a9a01754a6c5be413",
+   "bytes": 7907
+  },
+  "dev_h9_v1/h9_step3b_secondary.py": {
+   "sha256": "e1fa056e07bde07e2fcad1ed9dc52c7aecad13605f3e117c8c63fd53bdce32e0",
+   "bytes": 7598
+  },
+  "dev_h9_v1/h9_step4_decide.py": {
+   "sha256": "0c43e3d019d2f38d7361d8e247b3f1626f611b6ba4601098988960ddeb9c8a02",
+   "bytes": 3935
+  },
+  "dev_h9_v1/results/h9_s2s3_devref.json": {
+   "sha256": "466423a9e54b2c06fa29eed3f957044aafa35d131e847552156eff63313c996e",
+   "bytes": 3774
+  },
+  "dev_h9_v1/results/h9_step0_selftest.json": {
+   "sha256": "15d4a20e822936ef3687aba709c6b45d66ee43a14f45b5bda3ff6de43b8193d3",
+   "bytes": 94139
+  },
+  "dev_h9_v1/results/h9_step0b_selftest.json": {
+   "sha256": "c8cdb5942b8a1ceb2c126bdb5c58691bb9c0ae5e5e0af21480259ef89f3b1ff5",
+   "bytes": 876
+  }
+ },
+ "prereg": {
+  "primary": "episode-level paired segF1 delta (P-A); cell=(episode,object) segF1, episode value = mean over objects, then seed mean",
+  "delta_min": 0.01,
+  "ci_must_exclude_zero": true,
+  "min_pos_episodes": 24,
+  "equiv_upper": 0.005,
+  "max_ci_width": 0.02,
+  "boot": 4000,
+  "rng_seed": 20261111,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "fold_seed_rule": "20261110+1000*seed+17",
+  "decoder": "viterbi_lag(3)",
+  "train_rows": 169601,
+  "n_sealed": 37,
+  "aggregation": "cell=(episode,object) segF1 -> episode mean over objects -> seed mean -> episode mean; CI by episode-cluster bootstrap",
+  "cluster_unit": "episode (n=37); (episode,object) cells only build the episode score; seeds averaged within episode",
+  "pairing": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "encoder_seed": "SEED_BASE + 1000*s + 18",
+   "triples": "(E_s, A_s, P_s) strictly one-to-one; P_s fit on E_s's h with the same 169601 rows",
+   "checks": [
+    "3 distinct encoder/head/probe fingerprints",
+    "identical train_rows_sha",
+    "n_rows_head == n_rows_probe",
+    "pair.seed == file seed"
+   ]
+  },
+  "secondary": {
+   "S2": {
+    "metric": "native low-level segment frames in the 5 Hz grid",
+    "judged_classes": [
+     "Release",
+     "Lift"
+    ],
+    "band_pp": 0.1,
+    "pooled_band_pp": 0.1,
+    "min_n": 20,
+    "verdicts": [
+     "S2-PASS",
+     "S2-SHIFT",
+     "S2-UNDERPOWERED"
+    ],
+    "affects_primary": false
+   },
+   "S3": {
+    "metric": "Release GT-run IoU@0.5 match by length bucket + Grasp share in long runs",
+    "arm": "SF reference (deterministic)",
+    "buckets": [
+     1,
+     2,
+     "3-5",
+     ">=6"
+    ],
+    "long_ge": 6,
+    "m6_max": 0.6,
+    "drop_vs_short_min": 0.2,
+    "g6_min": 0.3,
+    "min_n": 20,
+    "verdicts": [
+     "S3-PASS",
+     "S3-NOT_REPLICATED",
+     "S3-UNDERPOWERED"
+    ],
+    "affects_primary": false
+   },
+   "firewalls": [
+    "no change to arms/hparams/post-processing",
+    "thresholds locked with SPEC",
+    "cannot trigger re-runs or extra seeds"
+   ]
+  }
+ },
+ "power": {
+  "dev_delta": 0.0192,
+  "dev_sd_episode": 0.0215,
+  "mde80_at_n37": 0.0099,
+  "sim_confirm_rate_at_dev_effect": 1.0,
+  "sim_false_confirm_rate_at_null": 0.002
+ },
+ "rev": "rev1-2026-11-11",
+ "dev_reference": {
+  "s2": {
+   "pooled_share_le2": 0.149,
+   "Release_share_le2": 0.549,
+   "Lift_share_le2": 0.387,
+   "n_segments": 7743
+  },
+  "s3": {
+   "match": {
+    "1": 0.8704,
+    "2": 0.9406,
+    "3-5": 0.8568,
+    ">=6": 0.2804
+   },
+   "n_long": 189,
+   "grasp_share_ge6": 0.5935,
+   "grasp_share_ge9": 0.6676
+  },
+  "episode_level": {
+   "A": 0.739,
+   "P": 0.7582,
+   "delta": 0.0192,
+   "sd": 0.0215,
+   "n": 111,
+   "pos": 92
+  }
+ },
+ "environment": {
+  "python": "3.13",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1",
+  "threads": 2,
+  "pythonhashseed": 0
+ }
+}

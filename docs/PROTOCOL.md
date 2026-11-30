@@ -134,6 +134,13 @@ train_seed(i) = 20261110 + 1000 * i + 18        i = 0, 1, 2
               = 20261128, 20262128, 20263128
 ```
 
+These are the **training seeds**. The frozen development runner additionally records
+`fold_seed = 20261127 + 1000 * i` for object-level folds and derives the GRU seed as
+`fold_seed + 1`, so `h9_step2_seed*.json` lists 20261128/20262128/20263128 from a different
+naming path. The values agree with the confirmation training seeds above; the names differ
+because the two scripts build the seed from different bases. No seed was chosen after seeing
+test-side data.
+
 Seeds are averaged **inside** each episode before any inference is computed; the seed is not a
 statistical unit and 3 × 37 is never treated as a sample size.
 

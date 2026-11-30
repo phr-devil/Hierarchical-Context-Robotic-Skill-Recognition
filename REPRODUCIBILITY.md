@@ -2,14 +2,13 @@
 
 What was re-run, what was not, and how to check either claim.
 
-**Status at `v2.0.1`.** That release changes documentation, citation metadata and licence terms
-only: the algorithm, the configuration, the tests and the frozen results are unchanged from
-`v2.0.0`, so the evidence classes below carry over without re-verification, and nothing here was
-re-run to produce it. The text that did change is the short-segment diagnostic in `README.md` and
-`docs/RESULTS.md`, which now separates grid coverage from zero-frame censoring and no longer
-implies a ceiling on segmental F1 that the measurement does not support. The commands under
-"Reproducing the verification" are the ones actually executed; `scripts/20_train_predict.py` and
-`scripts/30_score.py` were not executed against the corpus.
+**Status at the local `v2.0.2` candidate.** The frozen algorithm, configuration and numerical
+results are unchanged from `v2.0.0`/`v2.0.1`. This candidate adds the published score-side
+[evidence package](evidence/README.md), exact environment records, a reference-grid digest, the
+missing default-path guard test and documentation corrections. No training, holdout scoring or
+SEALED access was repeated to produce it. The commands under "Reproducing the verification" are
+non-experimental checks; `scripts/20_train_predict.py` and `scripts/30_score.py` were not executed
+against the corpus. The candidate is local only: no tag was created and nothing was pushed.
 
 ---
 
@@ -59,12 +58,15 @@ need the corpus and 554 MB of intermediate posteriors; nothing in the existing
 
 | | |
 |---|---|
-| Python | 3.13 (3.10+ expected to work) |
+| Python | 3.13 (local interpreter 3.13.14; 3.10+ expected to work) |
 | CPU only | no GPU used at any point |
-| numpy / scipy / scikit-learn / torch / h5py | versions printed by `scripts/00_check_env.py` |
+| numpy / scipy / scikit-learn / torch / h5py | 2.5.4 / 1.18.1 / 1.9.1 / 2.15.0+cpu / 3.16.0 |
+| threads and hashing | `OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, `OPENBLAS_NUM_THREADS=2`, two torch threads, `PYTHONHASHSEED=0` |
 | wall clock, one seed | ≈ 4 min training and inference, ≈ 2 min grid and features for 111 episodes |
 
-`pytest` runs the whole unit suite in well under a minute without the corpus.
+The exact pins, their provenance and the determinism caveat are in
+[ENVIRONMENT.md](ENVIRONMENT.md) and `requirements-frozen.txt`. `pytest` runs
+the unit suite in well under a minute without the corpus.
 
 ---
 
@@ -165,17 +167,27 @@ with the censoring table, because that half uses no prediction.
 ## Reproducing the verification
 
 ```bash
-# unit tests, no dataset required
+# unit tests and published-evidence checks, no dataset required
 pytest
+python scripts/95_verify_evidence.py
 
 # grid equivalence (needs the corpus and a reference grid file)
 python scripts/90_verify_dev_grid.py \
     --reference /path/to/reference_grid.npz \
     --dataset-root /path/to/REASSEMBLE
+
+# check that a locally built grid matches the published digest, without
+# redistributing the grid itself
+python scripts/96_reference_grid_digest.py \
+    --reference /path/to/grid.npz \
+    --check evidence/grid/REFERENCE_GRID_MANIFEST.json
 ```
 
 The reference file must contain `grid_ep`, `grid_t`, `grid_label`, `is_bg` and `ALL`, which is
-the layout the frozen scoring program used. Exit code 0 means the rebuild is identical.
+the layout the frozen scoring program used. Exit code 0 from `scripts/90` means the rebuild is
+identical. `scripts/96` compares the file digest and canonical array digests recorded in
+`evidence/grid/REFERENCE_GRID_MANIFEST.json`; the raw `ALL` array is not published, so a reader
+must build it from the corpus they obtained.
 
 ---
 
@@ -187,7 +199,9 @@ the layout the frozen scoring program used. Exit code 0 means the rebuild is ide
 | cell/episode aggregation, bootstrap, decision rule | REPRODUCED |
 | training, test inference, per-class and pooled scores | FROZEN_VERIFIED |
 | grid censoring, long-`Release` confusion | FROZEN_VERIFIED |
-| development decoder sensitivity (four transition matrices) | POST_HOC_DEV — measured once on the development pool, outside this repository; summary in [docs/DECODER_SENSITIVITY.md](docs/DECODER_SENSITIVITY.md) |
+| development decoder sensitivity (four transition matrices) | POST_HOC_DEV — measured once on the development pool, outside this repository; score-side results in `evidence/auxiliary/`, summary in [docs/DECODER_SENSITIVITY.md](docs/DECODER_SENSITIVITY.md) |
+| published evidence package | FROZEN_VERIFIED / REPRODUCED-from-frozen / READ_ONLY_CHECK by directory; see [evidence/README.md](evidence/README.md) |
+| development reference-grid digest | READ_ONLY_CHECK — digest and summary only; no corpus data redistributed |
 | `legacy/context_study/` results | REPORTED_ONLY — archived, not reproduced by this code, not part of the current claim |
 
 No result in this repository is labelled REPRODUCED unless it was recomputed here and matched.

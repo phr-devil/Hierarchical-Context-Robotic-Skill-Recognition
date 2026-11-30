@@ -1,0 +1,37 @@
+{
+  "reference_file": "grid.npz",
+  "bytes": 94367992,
+  "file_sha256": "558ce18a16b9c79c837dd27bb1dbb988e3afb99686d72f9dcb0d85f7725562cc",
+  "array_digests": {
+    "grid_ep": "6edcd902a0abfff479a787f3ba633348e3fd6e700ed0882b43a3f645d364c6a0",
+    "grid_t": "cba13bb51fc51c22a6791a54270b72be45cbe71d19f902776401068f94664b6d",
+    "grid_label": "da117fd69b6b16fbc4ed606b61386f32196e875fcd7dd60af4a3f7b46190671b",
+    "is_bg": "52613e222772c5f273a229798973fddbe276c2c3642369c08271094ab2fd569e",
+    "ALL": "b7e581e1b29c4c86d21584ceabd21d0d5b60d7be8c1c1e3bc72482ec81a04bf9"
+  },
+  "summary": {
+    "frames": 185451,
+    "episodes": 111,
+    "annotated_frames": 169728,
+    "background_frames": 15723,
+    "all_shape": [
+      185451,
+      72
+    ],
+    "all_dtype": "float32",
+    "label_counts": {
+      "-1": 15723,
+      "0": 25255,
+      "1": 50242,
+      "2": 63133,
+      "3": 3165,
+      "4": 1540,
+      "5": 8770,
+      "6": 5897,
+      "7": 4593,
+      "8": 7133
+    }
+  },
+  "canonical_array_rule": "sha256(dtype.str|shape + C-order raw bytes) for grid_ep, grid_t, grid_label, is_bg, ALL",
+  "note": "The file digest is container-specific; array digests are the portable comparison."
+}

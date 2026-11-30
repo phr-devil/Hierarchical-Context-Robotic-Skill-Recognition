@@ -1,0 +1,49 @@
+{
+ "ok": true,
+ "got": {
+  "identity": {
+   "S2": "S2-PASS",
+   "S3": "S3-PASS"
+  },
+  "s2_shift": {
+   "S2": "S2-SHIFT"
+  },
+  "s3_no_gap": {
+   "S3": "S3-NOT_REPLICATED"
+  },
+  "s3_low_conf": {
+   "S3": "S3-NOT_REPLICATED"
+  },
+  "s3_thin": {
+   "S3": "S3-UNDERPOWERED"
+  }
+ },
+ "want": {
+  "identity": {
+   "S2": "S2-PASS",
+   "S3": "S3-PASS"
+  },
+  "s2_shift": {
+   "S2": "S2-SHIFT"
+  },
+  "s3_no_gap": {
+   "S3": "S3-NOT_REPLICATED"
+  },
+  "s3_low_conf": {
+   "S3": "S3-NOT_REPLICATED"
+  },
+  "s3_thin": {
+   "S3": "S3-UNDERPOWERED"
+  }
+ },
+ "fingerprint": {
+  "same_object_stable": true,
+  "different_seed_differs": true,
+  "dummy_stable": true,
+  "hashes": [
+   "213e67b54936069c",
+   "279327c41dabbe4a"
+  ]
+ },
+ "note": "自检只验证判定函数与指纹函数的行为；不训练、不产生任何封存侧结论"
+}

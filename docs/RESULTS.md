@@ -84,12 +84,17 @@ Pooled (one count table over the whole split) and frame accuracy, seed-averaged:
 
 | Arm | pooled segF1 | TP | FP | FN | frame accuracy |
 |---|---|---|---|---|---|
-| A | 0.6866 | 2,037 | 1,482 | 381 | 0.9133 |
-| P | 0.7329 | 2,147 | 1,293 | 271 | 0.9224 |
+| A | 0.6866 | 2,038 | 1,483 | 381 | 0.9133 |
+| P | 0.7329 | 2,148 | 1,294 | 271 | 0.9224 |
 | S | 0.6246 | 1,945 | 1,864 | 474 | 0.8813 |
 
-From A to P: +110 true positives, −189 false positives, −110 misses. The readout buys precision
-more than recall.
+The integer counts are the **nearest-integer rounding of the three-seed means**
+(2037.67/1482.67/381.33 and 2147.67/1293.67/271.33 for A and P). They match
+`results/paper_results.json`. Pooled segF1 is the mean of the three per-seed
+F1 values (0.6866 for A), **not** F1 recomputed from the rounded counts
+(0.6862); the difference is a reporting convention, not a numerical conflict.
+From A to P: +110 true positives, −189 false positives, −110 misses, computed
+from the unrounded means. The readout buys precision more than recall.
 
 Cell-level diagnostic (`REPRODUCED` from frozen per-cell values): 473 cells, mean Δ +0.0492,
 sd 0.0668, 344 positive. Diagnostic only — cells are not independent observations.

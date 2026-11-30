@@ -17,8 +17,8 @@ abstract: >-
   under a pre-registered rule that is reported together with the clause it
   conflicts with.
 type: software
-version: "2.0.1"
-date-released: "2026-11-18"
+version: "2.0.2"
+date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/phr-devil/Hierarchical-Context-Robotic-Skill-Recognition"
 url: "https://github.com/phr-devil/Hierarchical-Context-Robotic-Skill-Recognition"

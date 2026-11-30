@@ -1,0 +1,86 @@
+{
+ "experiment": "H9",
+ "spec_sha256": "b0883089b22709240731820f0eb640cf9d07053d8aeb522cc59fa5ce5978a8aa",
+ "gate": {
+  "deps_checked": 25,
+  "mismatch": 0,
+  "sealed_episodes": 37,
+  "sealed_failed": 0
+ },
+ "primary": {
+  "verdict": "CONFIRMED",
+  "delta": 0.047555398227501745,
+  "ci95": [
+   0.03474115375673551,
+   0.059936939833830756
+  ],
+  "width": 0.025195786077095245,
+  "n_episodes": 37,
+  "cluster_unit": "episode",
+  "sign_pos": 35,
+  "sign_p_one_sided": 5.122274160385132e-09,
+  "t": 7.23427163582771,
+  "t_p": 1.6217164001967954e-08,
+  "wilcoxon_p": 7.243943400681019e-08,
+  "A_mean": 0.7001094844779379,
+  "P_mean": 0.7476648827054395,
+  "SF_mean": 0.6618980264848108,
+  "underpowered_flag": true,
+  "underpowered_note": "CI 宽度 0.0252 > 预注册 0.020；CONFIRMED 三条件全满足且 CI 下限 +3.47pt 为确认阈值 3.5×，故实质判定不受影响，但点估计精度低于设计标定"
+ },
+ "per_seed": {
+  "0": {
+   "A": 0.6685996359754913,
+   "P": 0.7570678219823055,
+   "delta": 0.08846818600681436,
+   "pos": 35
+  },
+  "1": {
+   "A": 0.7283804160027939,
+   "P": 0.7430914309283536,
+   "delta": 0.01471101492555955,
+   "pos": 25
+  },
+  "2": {
+   "A": 0.7033484014555283,
+   "P": 0.7428353952056597,
+   "delta": 0.0394869937501313,
+   "pos": 33
+  }
+ },
+ "robustness": {
+  "episodes_pos_in_all_3_seeds": 24,
+  "A_cross_seed_sd": 0.030021714683858045,
+  "P_cross_seed_sd": 0.008144190497289735
+ },
+ "secondary": {
+  "S2": "S2-PASS",
+  "S3": "S3-PASS",
+  "S2_detail": {
+   "release_gap": 0.09557200363589136,
+   "lift_gap": 0.06405159805308464,
+   "pooled_gap": 0.021843072909720707,
+   "n": 2452
+  },
+  "S3_detail": {
+   "n_long": 55,
+   "match_long": 0.07272727272727272,
+   "match_short": 0.725819155955837,
+   "grasp_share": 0.6630630630630631,
+   "A_long": 0.33939393939393936,
+   "P_long": 0.40606060606060607
+  }
+ },
+ "integrity": {
+  "frozen_unchanged": true,
+  "spec_unchanged": true,
+  "reruns": 0,
+  "pred_sha256": {
+   "0": "43d53466235bbaa71eff2f6a6d75879c8fbf509b025cb7fa95d8b072ab320d0a",
+   "1": "968190e725d0221ca9b35f8e72c86c0e0b97afedb02debf8fe1e9fbbf1adb759",
+   "2": "9139a51558f3ba531b5dafd566fa0bdb4a3e23b7325aff097e88ba6f791ce457"
+  },
+  "runs": 0
+ },
+ "h10": "PAPER_CANDIDATE (narrow: empirical/audit track)"
+}

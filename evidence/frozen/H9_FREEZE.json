@@ -1,0 +1,125 @@
+{
+ "frozen_at": "2026-11-11T19:5x+09:00",
+ "consumed": "SEALED read exactly once, 2026-11-11 19:11-19:16",
+ "reruns": 0,
+ "sealed_status": "CONSUMED — no further SEALED analysis permitted",
+ "verdict": "CONFIRMED",
+ "clause_conflict": {
+  "rule": "SPEC §5 判定表",
+  "condition_met": "Δ̂=+0.0476 ≥ 0.010 ∧ CI下限 +0.0347 > 0 ∧ 35/37 ≥ 24/37",
+  "conflict": "CI 宽度 0.0252 > 预注册 MAX_WIDTH 0.020",
+  "prose_reading": "SPEC 把'CI 宽度>0.020'写在 INCONCLUSIVE 的'其余'分支 ⇒ 严格读法可判 INCONCLUSIVE",
+  "code_reading": "h9_step4_decide.py（哈希已锁）先判 CONFIRMED 分支 ⇒ 输出 CONFIRMED",
+  "resolution": "不事后修改判定。两者并列报告；实质判定不受影响（CI 下限 +3.47pt = 确认阈值 3.5×）。",
+  "immutable": true
+ },
+ "spec": {
+  "path": "dev_h9_v1/SPEC.md",
+  "sha256": "b0883089b22709240731820f0eb640cf9d07053d8aeb522cc59fa5ce5978a8aa"
+ },
+ "scripts": {
+  "SPEC.md": "b0883089b22709240731820f0eb640cf9d07053d8aeb522cc59fa5ce5978a8aa",
+  "SPEC.sha256": "f86dff503017c83042511697b166a2ba84131896160b4beb82bf935583070720",
+  "h9_common.py": "2eec8f396eed47168bf39eda57c8a2b3525c909493a98c7571f5460850028300",
+  "h9_step1_sealed_grid.py": "fff9e3a80eca4f6f1357bfd5dfbcfb273fbdeeec66361c9c0927a413f0aade42",
+  "h9_step2_train_predict.py": "bc4e4a6128fa8f729bd0201a2e365bec2ec1cb4f37ba81e2f36aead6b558bfe2",
+  "h9_step3_score.py": "4257c0cd3fc6a24cb8af687a03460c23fcd1ffb7eee5854a9a01754a6c5be413",
+  "h9_step3b_secondary.py": "e1fa056e07bde07e2fcad1ed9dc52c7aecad13605f3e117c8c63fd53bdce32e0",
+  "h9_step4_decide.py": "0c43e3d019d2f38d7361d8e247b3f1626f611b6ba4601098988960ddeb9c8a02",
+  "h9_s2s3_devref.py": "9e3ed3073fb98bc8d657691d6d6cb2b2ae0e9750f22f5b5050f04c80aae3105d"
+ },
+ "artifacts": {
+  "H9_SPEC_LOCK.json": {
+   "sha256": "9c291ce89a11eb155aea340c941588de3a7278ecd25aca49472f23815a9623d3",
+   "bytes": 6788
+  },
+  "h9_step1_manifest.json": {
+   "sha256": "67d6bdb5dfb00a0b913bb4e8a2804dea96c6fc90eddfcb4792d3f00eb2055961",
+   "bytes": 5775
+  },
+  "h9_step2_seed0.json": {
+   "sha256": "aabe72262c5ed2976a718ad71f2862790e0b19868b521e958ff6ff97bc89018b",
+   "bytes": 3145
+  },
+  "h9_step2_seed1.json": {
+   "sha256": "d2ca696add139b1294da23bee4e1599ffa81b55e977f6cd6555ebf3846403883",
+   "bytes": 3145
+  },
+  "h9_step2_seed2.json": {
+   "sha256": "9306ee9b311dcfd95d909dce8086253be55b9600f3ab818e29b2cd7f057f786a",
+   "bytes": 3145
+  },
+  "h9_scores.json": {
+   "sha256": "2a4cac5d02f3e73e073597fd7a43ea21e67ac6346b6e24c0d8bfd809d02c6a3e",
+   "bytes": 258441
+  },
+  "h9_secondary.json": {
+   "sha256": "dacc64903559f9edc0194c06338f60aacebd75f29a001a07a5da845ef1af2785",
+   "bytes": 10484
+  },
+  "h9_verdict.json": {
+   "sha256": "c58664796b2f564c360095619080c965f2af2fb0f94c6e0104eaab3c30e76e05",
+   "bytes": 3575
+  },
+  "H9_FINAL.json": {
+   "sha256": "b4ecc7485aa4bea808acb38b44736c52b12a2c351ca08d4d62f54d44ccd5fe96",
+   "bytes": 2349
+  },
+  "sealed_features.npz": {
+   "sha256": "78e8d39f30aaa992624778d8427ba601256c4924321f950010a5098ff091bbff",
+   "bytes": 11948255
+  },
+  "sealed_labels.npz": {
+   "sha256": "48e15c415d4b6ddd3a4d9931ea1647f40f9c935aa8f92fc44638a8d21e3e0a06",
+   "bytes": 247179
+  },
+  "sealed_segments.npz": {
+   "sha256": "6117eb82fc5033e05a06996b247dddeba3708362cc7a886f5640ad58f980bdd0",
+   "bytes": 24886
+  },
+  "pred_seed0.npz": {
+   "sha256": "43d53466235bbaa71eff2f6a6d75879c8fbf509b025cb7fa95d8b072ab320d0a",
+   "bytes": 5731364
+  },
+  "pred_seed1.npz": {
+   "sha256": "968190e725d0221ca9b35f8e72c86c0e0b97afedb02debf8fe1e9fbbf1adb759",
+   "bytes": 5728366
+  },
+  "pred_seed2.npz": {
+   "sha256": "9139a51558f3ba531b5dafd566fa0bdb4a3e23b7325aff097e88ba6f791ce457",
+   "bytes": 5730175
+  },
+  "run_step1.log": {
+   "sha256": "30fc3b0c8d9c82e27e8ee2b66132b9310454a0ef51b61e0b955c3a19503ae3fc",
+   "bytes": 364
+  },
+  "run_step2_seed0.log": {
+   "sha256": "23b4e2f794432d3652ac62a23195cde59ebeea8e6125e4d4665801270756bdfb",
+   "bytes": 177
+  },
+  "run_step2_seed1.log": {
+   "sha256": "fcf0701a5a646f9f46d61098962a1c233480ad155f660380e4eddffbb71ff5ec",
+   "bytes": 177
+  },
+  "run_step2_seed2.log": {
+   "sha256": "ac1507930a77acbd42a0a98982726f641743ddd0f6f0541c321b87ac130182b6",
+   "bytes": 177
+  },
+  "run_step3.log": {
+   "sha256": "57e27b24e1f04705558349a0e58f221252a562b2e2a8b5bef661dd4d16d7e3bd",
+   "bytes": 312
+  },
+  "run_step3b.log": {
+   "sha256": "82e308009286bca1cb62d1cf8d6eb99a838dc5e7c791214907091582362092e1",
+   "bytes": 127
+  },
+  "run_step4.log": {
+   "sha256": "0bd902b979e29bb0a26c6f77242dad9a59eed08218ef25ae779786f305005453",
+   "bytes": 301
+  },
+  "h9_s2s3_devref.json": {
+   "sha256": "466423a9e54b2c06fa29eed3f957044aafa35d131e847552156eff63313c996e",
+   "bytes": 3774
+  }
+ }
+}

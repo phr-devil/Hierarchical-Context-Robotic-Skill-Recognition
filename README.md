@@ -142,7 +142,9 @@ object-identity signal is used at inference time.
 
 ## Installation
 
-Python 3.10 or newer, CPU only.
+Python 3.10 or newer, CPU only. `requirements.txt` states the supported ranges;
+[ENVIRONMENT.md](ENVIRONMENT.md) and `requirements-frozen.txt` record the exact
+H9 confirmation environment.
 
 ```bash
 python -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activate
@@ -184,9 +186,10 @@ python scripts/50_censoring.py --split test --dataset-root /data/REASSEMBLE
 ```
 
 Generated grids, features, the memory-mapped stack and the predictions land in `./artifacts`, which
-is not committed. Steps 3 and 4 write `results/scores.json` and `results/decision.json`; the two
-JSON files already in `results/` are the frozen record, so a local run overwrites them — commit that
-only if you intend to replace the record.
+is not committed. Steps 3 and 4 create **new** files `results/scores.json` and
+`results/decision.json`. The frozen record is `results/paper_results.json` and
+`results/decision_record.json`; a local run does not overwrite those two files. Do not treat the
+newly generated files as a replacement for the frozen record.
 
 Runtime on one CPU core, development split of 111 episodes / 185,451 frames: grid and features
 about 1 minute, one seed of training about 4 minutes, scoring under a minute.
@@ -247,6 +250,12 @@ inherited from the frozen implementation are in [docs/SCORING.md](docs/SCORING.m
 ---
 
 ## Reproducibility status
+
+A score-side [evidence package](evidence/README.md) is published alongside the
+code: pre-registration, locked specification, freeze manifest, 37-episode
+paired values, plotting data and the development sensitivity results. It
+contains no SEALED labels, predictions or DEV posteriors. Verify it with
+`python scripts/95_verify_evidence.py`.
 
 Not everything here was re-run, and the difference matters.
 

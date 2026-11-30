@@ -1,0 +1,5 @@
+eval frames=48644  bg=4910  artifact=0
+cells=473  episodes=37  runs=2419  objs/episode mean=12.8
+pairing ok: 3 distinct encoders / heads / probes, same train rows (79190599003034dc)
+episode-mean  A=0.7001  P=0.7477  SF=0.6619
+paired Δ=+0.0476  sd=0.0400  pos=35/37  (cells n=473, Δ_cell=+0.0492, pos=344)

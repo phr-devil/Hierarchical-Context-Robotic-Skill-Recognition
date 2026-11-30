@@ -2,9 +2,10 @@
 """Score the frozen predictions against the test labels.
 
 Run order matters: the holdout is scored once, after all seeds have produced
-their prediction files, and the prediction hashes are checked before any label is
-read.  Re-running this step on unchanged predictions is harmless; re-running the
-previous step in order to change the outcome is not.
+their prediction files. The prediction hashes are verified before any label is
+**used for scoring**; in this ported script the grid file (and therefore its
+labels) is loaded first. Re-running this step on unchanged predictions is
+harmless; re-running the previous step in order to change the outcome is not.
 
     python scripts/30_score.py
 """

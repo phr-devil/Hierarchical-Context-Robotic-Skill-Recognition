@@ -1,0 +1,153 @@
+{
+ "spec_sha256": "b0883089b22709240731820f0eb640cf9d07053d8aeb522cc59fa5ce5978a8aa",
+ "n_episodes": 37,
+ "cluster_unit": "episode",
+ "n_clusters": 37,
+ "delta": 0.047555398227501745,
+ "ci95": [
+  0.03474115375673551,
+  0.059936939833830756
+ ],
+ "width": 0.025195786077095245,
+ "t_stat": 7.23427163582771,
+ "t_p": 1.6217164001967954e-08,
+ "wilcoxon_p": 7.243943400681019e-08,
+ "sign_pos": 35,
+ "sign_tie": 0,
+ "sign_p_one_sided": 5.122274160385132e-09,
+ "A_mean": 0.7001094844779379,
+ "P_mean": 0.7476648827054395,
+ "SF_mean": 0.6618980264848108,
+ "rules": {
+  "confirm_delta": 0.01,
+  "equiv_upper": 0.005,
+  "min_pos": 24,
+  "max_width": 0.02,
+  "boot": 4000
+ },
+ "underpowered": true,
+ "verdict": "CONFIRMED",
+ "reading": "读出层效应在 37 个未见 Episode 上复现，可写为已确认（窄口径）。",
+ "secondary": {
+  "S2": "S2-PASS",
+  "S3": "S3-PASS",
+  "role": "只影响限制节口径，不参与主判定"
+ },
+ "secondary_detail": {
+  "S2": {
+   "judged_classes": [
+    "Release",
+    "Lift"
+   ],
+   "band": 0.1,
+   "min_n": 20,
+   "per_class": {
+    "Align": {
+     "n": 233,
+     "share_le2": 0.008583690987124463,
+     "dev_share_le2": 0.012542759407069556,
+     "gap": -0.003959068419945092,
+     "judged": false
+    },
+    "Approach": {
+     "n": 526,
+     "share_le2": 0.0019011406844106464,
+     "dev_share_le2": 0.0005973715651135006,
+     "gap": 0.0013037691192971457,
+     "judged": false
+    },
+    "Grasp": {
+     "n": 580,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.000576036866359447,
+     "gap": -0.000576036866359447,
+     "judged": false
+    },
+    "Lift": {
+     "n": 233,
+     "share_le2": 0.45064377682403434,
+     "dev_share_le2": 0.3865921787709497,
+     "gap": 0.06405159805308464,
+     "judged": true,
+     "pass_": true
+    },
+    "Nudge": {
+     "n": 10,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.0,
+     "gap": 0.0,
+     "judged": false
+    },
+    "Pull": {
+     "n": 299,
+     "share_le2": 0.06354515050167224,
+     "dev_share_le2": 0.05255878284923928,
+     "gap": 0.010986367652432959,
+     "judged": false
+    },
+    "Push": {
+     "n": 55,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.0,
+     "gap": 0.0,
+     "judged": false
+    },
+    "Release": {
+     "n": 453,
+     "share_le2": 0.6445916114790287,
+     "dev_share_le2": 0.5490196078431373,
+     "gap": 0.09557200363589136,
+     "judged": true,
+     "pass_": true
+    },
+    "Twist": {
+     "n": 63,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.004830917874396135,
+     "gap": -0.004830917874396135,
+     "judged": false
+    }
+   },
+   "pooled": {
+    "share_le2": 0.17088091353996737,
+    "dev_share_le2": 0.14903784063024667,
+    "gap": 0.021843072909720707,
+    "pass_": true
+   },
+   "status": "S2-PASS"
+  },
+  "S3": {
+   "status": "S3-PASS",
+   "n_long": 55,
+   "match_long": 0.07272727272727272,
+   "match_short": 0.725819155955837,
+   "share_conf": 0.6630630630630631,
+   "dev": {
+    "match_long": 0.2804232804232804,
+    "share_conf": 0.5935175345377258
+   },
+   "crit": {
+    "match_le_max": true,
+    "drop_vs_short": true,
+    "conf_ge_min": true
+   },
+   "thresholds": {
+    "m6_max": 0.6,
+    "gap": 0.2,
+    "g6_min": 0.3
+   }
+  },
+  "S3_descriptive_A_P": {
+   "A": {
+    "match_long": 0.33939393939393936,
+    "share_conf": 0.4852852852852853,
+    "n_long": 55
+   },
+   "P": {
+    "match_long": 0.40606060606060607,
+    "share_conf": 0.4678678678678679,
+    "n_long": 55
+   }
+  }
+ }
+}

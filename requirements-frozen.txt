@@ -1,0 +1,12 @@
+# Exact versions recorded for the H9 confirmation run (Python 3.13, CPU only).
+# The pre-registration fixed the first five lines; h5py 3.16.0 is the version of
+# the local environment at the time of the run and was not part of the pinned
+# preregistration list. Install the CPU torch wheel, not the CUDA build.
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0+cpu
+h5py==3.16.0
+
+# Tested with pytest 9.2.0; not a runtime dependency.
+pytest==9.2.0

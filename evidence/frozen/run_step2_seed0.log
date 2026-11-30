@@ -1,0 +1,5 @@
+DEV train rows=169601  K=9  seed=0
+A trained steps=6630 51s
+probe fitted 6s
+sealed frames=53554 eps=37
+frozen -> dev_h9_v1\results\pred_seed0.npz 43d53466235bbaa7 wall 66s

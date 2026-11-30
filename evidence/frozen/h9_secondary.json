@@ -1,0 +1,404 @@
+{
+ "spec_sha256": "b0883089b22709240731820f0eb640cf9d07053d8aeb522cc59fa5ce5978a8aa",
+ "n_episodes": 37,
+ "n_native_segments": 2452,
+ "S2": {
+  "definition": "原生 low-level 段在 5 Hz 网格中的帧数覆盖；无预测参与",
+  "dev": {
+   "pooled": {
+    "n": 7743,
+    "share_zero": 0.010719359421412888,
+    "share_one": 0.058504455637349864,
+    "share_le2": 0.14903784063024667,
+    "share_undetectable_native": 0.06922381505876275,
+    "med_frames": 20.0,
+    "med_dur": 4.210651874542236,
+    "total_dur": 36348.66781044006
+   },
+   "per_class": {
+    "Align": {
+     "n": 877,
+     "share_zero": 0.002280501710376283,
+     "share_one": 0.002280501710376283,
+     "share_le2": 0.012542759407069556,
+     "share_undetectable_native": 0.004561003420752566,
+     "med_frames": 20.0,
+     "med_dur": 4.299999952316284,
+     "total_dur": 5336.945019721985
+    },
+    "Approach": {
+     "n": 1674,
+     "share_zero": 0.0005973715651135006,
+     "share_one": 0.0,
+     "share_le2": 0.0005973715651135006,
+     "share_undetectable_native": 0.0005973715651135006,
+     "med_frames": 28.0,
+     "med_dur": 5.888000011444092,
+     "total_dur": 10577.745647668839
+    },
+    "Grasp": {
+     "n": 1736,
+     "share_zero": 0.000576036866359447,
+     "share_one": 0.0,
+     "share_le2": 0.000576036866359447,
+     "share_undetectable_native": 0.000576036866359447,
+     "med_frames": 36.0,
+     "med_dur": 7.4415000677108765,
+     "total_dur": 13179.389492750168
+    },
+    "Lift": {
+     "n": 895,
+     "share_zero": 0.05251396648044693,
+     "share_one": 0.13631284916201117,
+     "share_le2": 0.3865921787709497,
+     "share_undetectable_native": 0.1888268156424581,
+     "med_frames": 3.0,
+     "med_dur": 0.8910000324249268,
+     "total_dur": 900.7739906311035
+    },
+    "Nudge": {
+     "n": 60,
+     "share_zero": 0.0,
+     "share_one": 0.0,
+     "share_le2": 0.0,
+     "share_undetectable_native": 0.0,
+     "med_frames": 22.0,
+     "med_dur": 4.637928009033203,
+     "total_dur": 326.37978291511536
+    },
+    "Pull": {
+     "n": 723,
+     "share_zero": 0.0013831258644536654,
+     "share_one": 0.008298755186721992,
+     "share_le2": 0.05255878284923928,
+     "share_undetectable_native": 0.009681881051175657,
+     "med_frames": 7.0,
+     "med_dur": 1.6440529823303223,
+     "total_dur": 1970.711273908615
+    },
+    "Push": {
+     "n": 194,
+     "share_zero": 0.0,
+     "share_one": 0.0,
+     "share_le2": 0.0,
+     "share_undetectable_native": 0.0,
+     "med_frames": 26.5,
+     "med_dur": 5.596595525741577,
+     "total_dur": 1239.4352297782898
+    },
+    "Release": {
+     "n": 1377,
+     "share_zero": 0.02251270878721859,
+     "share_one": 0.23384168482207698,
+     "share_le2": 0.5490196078431373,
+     "share_undetectable_native": 0.25635439360929557,
+     "med_frames": 2.0,
+     "med_dur": 0.7416760921478271,
+     "total_dur": 1323.0524377822876
+    },
+    "Twist": {
+     "n": 207,
+     "share_zero": 0.0,
+     "share_one": 0.004830917874396135,
+     "share_le2": 0.004830917874396135,
+     "share_undetectable_native": 0.004830917874396135,
+     "med_frames": 27.0,
+     "med_dur": 5.799999952316284,
+     "total_dur": 1494.234935283661
+    }
+   }
+  },
+  "sealed": {
+   "pooled": {
+    "n": 2452,
+    "share_zero": 0.013458401305057096,
+    "share_one": 0.07177814029363784,
+    "share_le2": 0.17088091353996737,
+    "share_undetectable_native": 0.08523654159869494,
+    "med_frames": 17.0,
+    "med_dur": 3.7829999923706055,
+    "total_dur": 10488.287415266037
+   },
+   "per_class": {
+    "Align": {
+     "n": 233,
+     "share_zero": 0.0,
+     "share_one": 0.0,
+     "share_le2": 0.008583690987124463,
+     "share_undetectable_native": 0.0,
+     "med_frames": 20.0,
+     "med_dur": 4.367999792098999,
+     "total_dur": 1436.202794790268
+    },
+    "Approach": {
+     "n": 526,
+     "share_zero": 0.0019011406844106464,
+     "share_one": 0.0,
+     "share_le2": 0.0019011406844106464,
+     "share_undetectable_native": 0.0019011406844106464,
+     "med_frames": 23.0,
+     "med_dur": 4.878999948501587,
+     "total_dur": 2883.799831390381
+    },
+    "Grasp": {
+     "n": 580,
+     "share_zero": 0.0,
+     "share_one": 0.0,
+     "share_le2": 0.0,
+     "share_undetectable_native": 0.0,
+     "med_frames": 32.0,
+     "med_dur": 6.662999987602234,
+     "total_dur": 3998.1455125808716
+    },
+    "Lift": {
+     "n": 233,
+     "share_zero": 0.055793991416309016,
+     "share_one": 0.1888412017167382,
+     "share_le2": 0.45064377682403434,
+     "share_undetectable_native": 0.2446351931330472,
+     "med_frames": 3.0,
+     "med_dur": 0.8300001621246338,
+     "total_dur": 219.82324147224426
+    },
+    "Nudge": {
+     "n": 10,
+     "share_zero": 0.0,
+     "share_one": 0.0,
+     "share_le2": 0.0,
+     "share_undetectable_native": 0.0,
+     "med_frames": 24.5,
+     "med_dur": 5.249624490737915,
+     "total_dur": 49.38428616523743
+    },
+    "Pull": {
+     "n": 299,
+     "share_zero": 0.006688963210702341,
+     "share_one": 0.016722408026755852,
+     "share_le2": 0.06354515050167224,
+     "share_undetectable_native": 0.023411371237458192,
+     "med_frames": 6.0,
+     "med_dur": 1.5769517421722412,
+     "total_dur": 848.3734254837036
+    },
+    "Push": {
+     "n": 55,
+     "share_zero": 0.0,
+     "share_one": 0.0,
+     "share_le2": 0.0,
+     "share_undetectable_native": 0.0,
+     "med_frames": 21.0,
+     "med_dur": 4.449492931365967,
+     "total_dur": 288.8240132331848
+    },
+    "Release": {
+     "n": 453,
+     "share_zero": 0.037527593818984545,
+     "share_one": 0.2803532008830022,
+     "share_le2": 0.6445916114790287,
+     "share_undetectable_native": 0.31788079470198677,
+     "med_frames": 2.0,
+     "med_dur": 0.7000000476837158,
+     "total_dur": 404.50838923454285
+    },
+    "Twist": {
+     "n": 63,
+     "share_zero": 0.0,
+     "share_one": 0.0,
+     "share_le2": 0.0,
+     "share_undetectable_native": 0.0,
+     "med_frames": 26.0,
+     "med_dur": 5.498999834060669,
+     "total_dur": 359.22592091560364
+    }
+   }
+  },
+  "verdict": {
+   "judged_classes": [
+    "Release",
+    "Lift"
+   ],
+   "band": 0.1,
+   "min_n": 20,
+   "per_class": {
+    "Align": {
+     "n": 233,
+     "share_le2": 0.008583690987124463,
+     "dev_share_le2": 0.012542759407069556,
+     "gap": -0.003959068419945092,
+     "judged": false
+    },
+    "Approach": {
+     "n": 526,
+     "share_le2": 0.0019011406844106464,
+     "dev_share_le2": 0.0005973715651135006,
+     "gap": 0.0013037691192971457,
+     "judged": false
+    },
+    "Grasp": {
+     "n": 580,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.000576036866359447,
+     "gap": -0.000576036866359447,
+     "judged": false
+    },
+    "Lift": {
+     "n": 233,
+     "share_le2": 0.45064377682403434,
+     "dev_share_le2": 0.3865921787709497,
+     "gap": 0.06405159805308464,
+     "judged": true,
+     "pass_": true
+    },
+    "Nudge": {
+     "n": 10,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.0,
+     "gap": 0.0,
+     "judged": false
+    },
+    "Pull": {
+     "n": 299,
+     "share_le2": 0.06354515050167224,
+     "dev_share_le2": 0.05255878284923928,
+     "gap": 0.010986367652432959,
+     "judged": false
+    },
+    "Push": {
+     "n": 55,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.0,
+     "gap": 0.0,
+     "judged": false
+    },
+    "Release": {
+     "n": 453,
+     "share_le2": 0.6445916114790287,
+     "dev_share_le2": 0.5490196078431373,
+     "gap": 0.09557200363589136,
+     "judged": true,
+     "pass_": true
+    },
+    "Twist": {
+     "n": 63,
+     "share_le2": 0.0,
+     "dev_share_le2": 0.004830917874396135,
+     "gap": -0.004830917874396135,
+     "judged": false
+    }
+   },
+   "pooled": {
+    "share_le2": 0.17088091353996737,
+    "dev_share_le2": 0.14903784063024667,
+    "gap": 0.021843072909720707,
+    "pass_": true
+   },
+   "status": "S2-PASS"
+  }
+ },
+ "S3": {
+  "definition": "GT Release run（对象纯 run 内、帧索引 RLE）按帧长分桶；IoU@0.5 一对一匹配；长段内 Grasp 帧占比",
+  "arm": "SF (reference, deterministic)",
+  "dev": {
+   "target": "Release",
+   "confusion": "Grasp",
+   "buckets": {
+    "1-1": {
+     "n": 324,
+     "match": 0.8703703703703703
+    },
+    "2-2": {
+     "n": 404,
+     "match": 0.9405940594059405
+    },
+    "3-5": {
+     "n": 426,
+     "match": 0.8568075117370892
+    },
+    "6-1000000000": {
+     "n": 189,
+     "match": 0.2804232804232804
+    }
+   },
+   "long_ge6": {
+    "n_runs": 189,
+    "n_frames": 1882,
+    "share_pred_conf": 0.5935175345377258,
+    "share_pred_target": 0.2895855472901169
+   },
+   "long_ge9": {
+    "n_runs": 79,
+    "n_frames": 1125,
+    "share_pred_conf": 0.6675555555555556,
+    "share_pred_target": 0.1902222222222222
+   }
+  },
+  "sealed": {
+   "target": "Release",
+   "confusion": "Grasp",
+   "buckets": {
+    "1-1": {
+     "n": 127,
+     "match": 0.7007874015748031
+    },
+    "2-2": {
+     "n": 148,
+     "match": 0.8445945945945946
+    },
+    "3-5": {
+     "n": 106,
+     "match": 0.6320754716981132
+    },
+    "6-1000000000": {
+     "n": 55,
+     "match": 0.07272727272727272
+    }
+   },
+   "long_ge6": {
+    "n_runs": 55,
+    "n_frames": 555,
+    "share_pred_conf": 0.6630630630630631,
+    "share_pred_target": 0.18198198198198198
+   },
+   "long_ge9": {
+    "n_runs": 28,
+    "n_frames": 364,
+    "share_pred_conf": 0.6895604395604396,
+    "share_pred_target": 0.12087912087912088
+   }
+  },
+  "verdict": {
+   "status": "S3-PASS",
+   "n_long": 55,
+   "match_long": 0.07272727272727272,
+   "match_short": 0.725819155955837,
+   "share_conf": 0.6630630630630631,
+   "dev": {
+    "match_long": 0.2804232804232804,
+    "share_conf": 0.5935175345377258
+   },
+   "crit": {
+    "match_le_max": true,
+    "drop_vs_short": true,
+    "conf_ge_min": true
+   },
+   "thresholds": {
+    "m6_max": 0.6,
+    "gap": 0.2,
+    "g6_min": 0.3
+   }
+  },
+  "descriptive_A_P": {
+   "A": {
+    "match_long": 0.33939393939393936,
+    "share_conf": 0.4852852852852853,
+    "n_long": 55
+   },
+   "P": {
+    "match_long": 0.40606060606060607,
+    "share_conf": 0.4678678678678679,
+    "n_long": 55
+   }
+  }
+ },
+ "role": "次要验证：只检验限制节的两条陈述能否外推；不进入主判定、不触发调参"
+}

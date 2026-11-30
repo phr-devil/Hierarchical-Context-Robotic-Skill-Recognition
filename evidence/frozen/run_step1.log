@@ -1,0 +1,5 @@
+sealed episodes=37  classes=9
+grid ok=37 failed=0
+features ready (53554, 72) float32
+{"n_frames": 53554, "n_annot": 48644, "n_eval_frames": 48644, "n_objects": 17, "date_counts": {"2025-01-13": 18949, "2025-01-14": 7340, "2025-01-10": 8430, "2025-01-09": 12714, "2025-01-11": 6121}}
+step1 done -> D:/workbuddy-work/19\dev_h9_v1\results\h9_step1_manifest.json
