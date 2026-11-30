@@ -1,0 +1,46 @@
+{
+ "features": "SHORT+FORCE (72)",
+ "folds": 18,
+ "Lift": {
+  "n_onset": 2526,
+  "onset_auc": 0.9450813449844874,
+  "state_auc_vs_confuser": 0.9329763879631431,
+  "confuser": "Approach",
+  "n_state_frames": 3165
+ },
+ "Release": {
+  "n_onset": 4004,
+  "onset_auc": 0.9175713119784108,
+  "state_auc_vs_confuser": 0.9131366404141804,
+  "confuser": "Grasp",
+  "n_state_frames": 4593
+ },
+ "Nudge": {
+  "n_onset": 177,
+  "onset_auc": 0.862022579276354,
+  "state_auc_vs_confuser": 0.7610693956543195,
+  "confuser": "Grasp",
+  "n_state_frames": 1540
+ },
+ "Push": {
+  "n_onset": 582,
+  "onset_auc": 0.9067685572973329,
+  "state_auc_vs_confuser": 0.8320618717666812,
+  "confuser": "Grasp",
+  "n_state_frames": 5897
+ },
+ "Pull": {
+  "n_onset": 2166,
+  "onset_auc": 0.92759734286147,
+  "state_auc_vs_confuser": 0.97934125854808,
+  "confuser": "Approach",
+  "n_state_frames": 8770
+ },
+ "Twist": {
+  "n_onset": 621,
+  "onset_auc": 0.9080958312500068,
+  "state_auc_vs_confuser": 0.8361218029484926,
+  "confuser": "Align",
+  "n_state_frames": 7133
+ }
+}

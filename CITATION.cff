@@ -23,11 +23,15 @@ license: MIT
 repository-code: "https://github.com/phr-devil/Hierarchical-Context-Robotic-Skill-Recognition"
 url: "https://github.com/phr-devil/Hierarchical-Context-Robotic-Skill-Recognition"
 
-# TODO(authors): the manuscript's author list and order are not final. The alias
-# below identifies the repository owner only; replace it once the paper is settled.
+# Software authorship below follows the verifiable Git history and MIT copyright
+# holder. It is not a manuscript author list; update that separately at submission.
 authors:
   - alias: phr-devil
+    email: "249410792+phr-devil@users.noreply.github.com"
     website: "https://github.com/phr-devil"
+  - alias: 91haoran
+    email: "phr@nwafu.edu.cn"
+    website: "https://github.com/91haoran"
 
 keywords:
   - robotic assembly

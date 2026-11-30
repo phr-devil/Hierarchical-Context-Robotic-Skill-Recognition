@@ -1,6 +1,6 @@
 {
   "purpose": "Integrity manifest for the published score-side evidence package",
-  "generated_for": "local v2.0.2 release candidate",
+  "generated_for": "v2.0.2 release",
   "excluded_by_design": [
     "sealed_features.npz",
     "sealed_labels.npz",
@@ -11,7 +11,7 @@
     "development posteriors (554 MB), corpus HDF5, frozen reference grid ALL array"
   ],
   "verification": "python scripts/95_verify_evidence.py",
-  "n_files": 56,
+  "n_files": 59,
   "files": [
     {
       "path": "evidence/auxiliary/d0_code_check.json",
@@ -129,9 +129,27 @@
     },
     {
       "path": "evidence/figures/README.md",
-      "bytes": 1576,
-      "sha256": "2414c1b755e2d9bb84f9f39f9a483023805b34dfb023ce6f48cfe4ee719556e1",
+      "bytes": 3055,
+      "sha256": "a9b180ed98978885907e0b47e35b2a8fd4429c775f88d058f6bc5d3ae599e0c0",
       "evidence_class": "FROZEN_VERIFIED_INPUT"
+    },
+    {
+      "path": "evidence/figures/sources/a1_trace.json",
+      "bytes": 2982,
+      "sha256": "cdef3f13cce69309c7f330b00c80f953225f19ef6e4d0862b5d5dfc40b7643ff",
+      "evidence_class": "REPORTED_ONLY"
+    },
+    {
+      "path": "evidence/figures/sources/h1_registry.json",
+      "bytes": 10570,
+      "sha256": "56fdcccec6f6bb323dfce20c18cd888da379ea778ea4493e4b98abb13a14db4c",
+      "evidence_class": "REPORTED_ONLY"
+    },
+    {
+      "path": "evidence/figures/sources/x6_event.json",
+      "bytes": 1081,
+      "sha256": "6a942ddf5f07a34a64ec4a0312ed2ea658f8ec9f0009a3200923141be30b9e21",
+      "evidence_class": "REPORTED_ONLY"
     },
     {
       "path": "evidence/frozen/H9_FINAL.json",
@@ -345,8 +363,8 @@
     },
     {
       "path": "evidence/README.md",
-      "bytes": 3686,
-      "sha256": "f88c8ec9bc07269513a256c76ffc7fb2005faa2e270da1129ba303d3ea291b47",
+      "bytes": 3715,
+      "sha256": "3d9658f9f49c6f88bf87dd5c0a751233cb0765922abbf088ecbb57df59228b46",
       "evidence_class": "DOCUMENTATION"
     }
   ]

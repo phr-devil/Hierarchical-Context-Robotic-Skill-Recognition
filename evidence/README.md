@@ -8,7 +8,7 @@ labels, test predictions, DEV posteriors or corpus data are redistributed.
 |---|---|---|
 | `frozen/` | Pre-registration, locked specification, freeze manifest, prediction/row fingerprints, the 37-episode score file, secondary scores, verdict, logs and historical frozen scripts | `FROZEN_VERIFIED` |
 | `per_episode/` | 37 rows of A/P/S scores per seed, seed-averaged P−A, all-seed improvement flag; derived from `frozen/h9_scores.json` | `REPRODUCED` from frozen scores |
-| `figures/` | `FIGURE_PLOT_DATA.xlsx`, the exact numeric tables behind Figures 1–6 | `FROZEN_VERIFIED` inputs; plotting tables recomputed |
+| `figures/` | `FIGURE_PLOT_DATA.xlsx` and three DEV registries in `sources/`, the exact numeric tables behind Figures 1–6 | `FROZEN_VERIFIED` / `REPORTED_ONLY` inputs |
 | `auxiliary/` | Development decoder-sensitivity results, no-leak control, fidelity check, code-validation results, and the reports that explain them | `POST_HOC_DEV` / `READ_ONLY_CHECK` |
 | `grid/` | SHA-256 and canonical array digests of the development reference grid, plus shape/count summary | `READ_ONLY_CHECK` |
 

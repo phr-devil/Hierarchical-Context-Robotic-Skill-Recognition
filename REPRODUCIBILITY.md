@@ -2,13 +2,14 @@
 
 What was re-run, what was not, and how to check either claim.
 
-**Status at the local `v2.0.2` candidate.** The frozen algorithm, configuration and numerical
-results are unchanged from `v2.0.0`/`v2.0.1`. This candidate adds the published score-side
+**Status at `v2.0.2`.** The frozen algorithm, configuration and numerical results are unchanged
+from `v2.0.0`/`v2.0.1`. This release adds the published score-side
 [evidence package](evidence/README.md), exact environment records, a reference-grid digest, the
-missing default-path guard test and documentation corrections. No training, holdout scoring or
-SEALED access was repeated to produce it. The commands under "Reproducing the verification" are
-non-experimental checks; `scripts/20_train_predict.py` and `scripts/30_score.py` were not executed
-against the corpus. The candidate is local only: no tag was created and nothing was pushed.
+missing default-path guard test, a figure/evidence index, automated dataset-free CI and
+documentation corrections. No training, holdout scoring or SEALED access was repeated to produce
+it. The commands under "Reproducing the verification" are non-experimental checks;
+`scripts/20_train_predict.py` and `scripts/30_score.py` were not executed against the corpus.
+GitHub Actions repeats installation, tests and evidence verification on a clean checkout.
 
 ---
 

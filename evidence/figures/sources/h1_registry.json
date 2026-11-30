@@ -1,0 +1,367 @@
+{
+ "overall": {
+  "frame_acc": 0.8780903414484584,
+  "n_frames": 169601,
+  "seg_f1_fold_mean": 0.7027076376749454,
+  "seg_f1_fold_sd": 0.10557972102967776,
+  "seg_f1_pooled": 0.6902397171233945,
+  "frame_micro_f1": 0.8780903414484584
+ },
+ "per_class_sf": {
+  "Align": {
+   "frame_f1_fold_mean_zero": 0.8804401076168551,
+   "frame_f1_pooled": 0.8710332721929669,
+   "seg_f1_fold_mean_zero": 0.703414167635188,
+   "seg_f1_pooled": 0.6669516887558786,
+   "seg_tp": 780,
+   "seg_fp": 685,
+   "seg_fn": 94,
+   "seg_nonzero_folds": 17
+  },
+  "Approach": {
+   "frame_f1_fold_mean_zero": 0.9230010255705936,
+   "frame_f1_pooled": 0.9350817969358608,
+   "seg_f1_fold_mean_zero": 0.7355566833752153,
+   "seg_f1_pooled": 0.7390791027154664,
+   "seg_tp": 1565,
+   "seg_fp": 1000,
+   "seg_fn": 105,
+   "seg_nonzero_folds": 17
+  },
+  "Grasp": {
+   "frame_f1_fold_mean_zero": 0.9252385229857655,
+   "frame_f1_pooled": 0.9202277911209801,
+   "seg_f1_fold_mean_zero": 0.7957428977186669,
+   "seg_f1_pooled": 0.7644048943270301,
+   "seg_tp": 1718,
+   "seg_fp": 1044,
+   "seg_fn": 15,
+   "seg_nonzero_folds": 17
+  },
+  "Lift": {
+   "frame_f1_fold_mean_zero": 0.6765862140216072,
+   "frame_f1_pooled": 0.6873679076572915,
+   "seg_f1_fold_mean_zero": 0.6534329296492253,
+   "seg_f1_pooled": 0.6528549772612431,
+   "seg_tp": 646,
+   "seg_fp": 487,
+   "seg_fn": 200,
+   "seg_nonzero_folds": 17
+  },
+  "Nudge": {
+   "frame_f1_fold_mean_zero": 0.0021652832912306026,
+   "frame_f1_pooled": 0.007233273056057866,
+   "seg_f1_fold_mean_zero": 0.0,
+   "seg_f1_pooled": 0.0,
+   "seg_tp": 0,
+   "seg_fp": 19,
+   "seg_fn": 60,
+   "seg_nonzero_folds": 0
+  },
+  "Pull": {
+   "frame_f1_fold_mean_zero": 0.8360605709951138,
+   "frame_f1_pooled": 0.8825208484916326,
+   "seg_f1_fold_mean_zero": 0.7599394501764176,
+   "seg_f1_pooled": 0.7398047099368179,
+   "seg_tp": 644,
+   "seg_fp": 375,
+   "seg_fn": 78,
+   "seg_nonzero_folds": 17
+  },
+  "Push": {
+   "frame_f1_fold_mean_zero": 0.13484442496320953,
+   "frame_f1_pooled": 0.5532003759005951,
+   "seg_f1_fold_mean_zero": 0.0711444312514552,
+   "seg_f1_pooled": 0.25170068027210885,
+   "seg_tp": 74,
+   "seg_fp": 320,
+   "seg_fn": 120,
+   "seg_nonzero_folds": 4
+  },
+  "Release": {
+   "frame_f1_fold_mean_zero": 0.6177880876260302,
+   "frame_f1_pooled": 0.6301174795300819,
+   "seg_f1_fold_mean_zero": 0.6733670727689316,
+   "seg_f1_pooled": 0.6876790830945558,
+   "seg_tp": 1080,
+   "seg_fp": 718,
+   "seg_fn": 263,
+   "seg_nonzero_folds": 17
+  },
+  "Twist": {
+   "frame_f1_fold_mean_zero": 0.08002671677087371,
+   "frame_f1_pooled": 0.6187144019528071,
+   "seg_f1_fold_mean_zero": 0.060330695058964545,
+   "seg_f1_pooled": 0.41009463722397477,
+   "seg_tp": 130,
+   "seg_fp": 297,
+   "seg_fn": 77,
+   "seg_nonzero_folds": 2
+  }
+ },
+ "s4_arms": {
+  "A_check": {
+   "n_folds": 51,
+   "seg_f1_fold_mean": 0.7209591717584303,
+   "seg_f1_fold_sd": 0.07241173729392293,
+   "per_class_frame_f1_fold_mean_zero": {
+    "Align": 0.8955778249227387,
+    "Approach": 0.9479503269832965,
+    "Grasp": 0.9362545789466462,
+    "Lift": 0.7717944439604731,
+    "Nudge": 0.018103628679261064,
+    "Pull": 0.8501270811506809,
+    "Push": 0.17088580513654705,
+    "Release": 0.5584599616114967,
+    "Twist": 0.0777762326173802
+   },
+   "per_class_nonzero_folds": {
+    "Align": 51,
+    "Approach": 51,
+    "Grasp": 51,
+    "Lift": 51,
+    "Nudge": 11,
+    "Pull": 51,
+    "Push": 15,
+    "Release": 51,
+    "Twist": 6
+   },
+   "frame_acc": "UNKNOWN_NOT_LOGGED",
+   "per_class_seg_f1": "UNKNOWN_NOT_CACHED"
+  },
+  "probe_noctx": {
+   "n_folds": 51,
+   "seg_f1_fold_mean": 0.7384902000900416,
+   "seg_f1_fold_sd": 0.0712065503776431,
+   "per_class_frame_f1_fold_mean_zero": {
+    "Align": 0.9035585158729825,
+    "Approach": 0.952975731071702,
+    "Grasp": 0.9391447063039232,
+    "Lift": 0.7746833647887238,
+    "Nudge": 0.054316153116405384,
+    "Pull": 0.8508624681109583,
+    "Push": 0.17744675348812208,
+    "Release": 0.602882274751693,
+    "Twist": 0.0784655324906849
+   },
+   "per_class_nonzero_folds": {
+    "Align": 51,
+    "Approach": 51,
+    "Grasp": 51,
+    "Lift": 51,
+    "Nudge": 21,
+    "Pull": 51,
+    "Push": 15,
+    "Release": 51,
+    "Twist": 6
+   },
+   "frame_acc": "UNKNOWN_NOT_LOGGED",
+   "per_class_seg_f1": "UNKNOWN_NOT_CACHED"
+  },
+  "Dual2": {
+   "n_folds": 51,
+   "seg_f1_fold_mean": 0.721303475247022,
+   "seg_f1_fold_sd": 0.06548685778617629,
+   "per_class_frame_f1_fold_mean_zero": {
+    "Align": 0.8970882256706061,
+    "Approach": 0.951245847954913,
+    "Grasp": 0.9384031227498836,
+    "Lift": 0.7541660904541346,
+    "Nudge": 0.00873673022937485,
+    "Pull": 0.8582551291166112,
+    "Push": 0.17335783131371246,
+    "Release": 0.5787785621748236,
+    "Twist": 0.07688261949230457
+   },
+   "per_class_nonzero_folds": {
+    "Align": 51,
+    "Approach": 51,
+    "Grasp": 51,
+    "Lift": 51,
+    "Nudge": 5,
+    "Pull": 51,
+    "Push": 14,
+    "Release": 51,
+    "Twist": 6
+   },
+   "frame_acc": "UNKNOWN_NOT_LOGGED",
+   "per_class_seg_f1": "UNKNOWN_NOT_CACHED"
+  }
+ },
+ "registry": [
+  {
+   "id": "SF_AR_MAX",
+   "model": "SF-LR (72d)",
+   "post": "argmax",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "frame accuracy",
+   "value": 0.728628,
+   "source": "R11 a1_trace.L4",
+   "comparable_group": "17-fold object LODO|frame accuracy",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "SF_TAU05_VIT_ACC",
+   "model": "SF-LR (72d)",
+   "post": "prior^0.5 + Viterbi(lag3)",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "frame accuracy",
+   "value": 0.8780903414484584,
+   "source": "h1 replay",
+   "comparable_group": "17-fold object LODO|frame accuracy",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "SF_TAU05_VIT_SEG",
+   "model": "SF-LR (72d)",
+   "post": "prior^0.5 + Viterbi(lag3)",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "segF1 (fold mean)",
+   "value": 0.7027076376749454,
+   "source": "h1 replay",
+   "comparable_group": "17-fold object LODO|segF1 (fold mean)",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "SF_TAU05_VIT_SEG_POOLED",
+   "model": "SF-LR (72d)",
+   "post": "prior^0.5 + Viterbi(lag3)",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "segF1 (pooled runs)",
+   "value": 0.6902397171233945,
+   "source": "h1 replay",
+   "comparable_group": "17-fold object LODO|segF1 (pooled runs)",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "R0RE_SEG",
+   "model": "R0re GRU+ctx",
+   "post": "lag3",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "segF1 (fold mean)",
+   "value": 0.7167,
+   "source": "DEV_REVALIDATION_RESULTS.summary",
+   "comparable_group": "17-fold object LODO|segF1 (fold mean)",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "R0RE_ACC",
+   "model": "R0re GRU+ctx",
+   "post": "lag3",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "frame accuracy",
+   "value": 0.8816870183548446,
+   "source": "R11 a1_trace.L4.oof_frames",
+   "comparable_group": "17-fold object LODO|frame accuracy",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "PROBE_SEG",
+   "model": "probe_noctx (frozen GRU h -> LR)",
+   "post": "lag3",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "segF1 (fold mean, 4 seeds)",
+   "value": 0.7385,
+   "source": "S4_REPORT 表1",
+   "comparable_group": "17-fold object LODO|segF1 (fold mean, 4 seeds)",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "A_SEG",
+   "model": "A GRUskill-Full (softmax head)",
+   "post": "lag3",
+   "protocol": "17-fold object LODO",
+   "frames": 169601,
+   "metric": "segF1 (fold mean, 3 seeds)",
+   "value": 0.721,
+   "source": "S4_REPORT 表1",
+   "comparable_group": "17-fold object LODO|segF1 (fold mean, 3 seeds)",
+   "cross_metric_comparable": false
+  },
+  {
+   "id": "LODO_LR_DATE",
+   "model": "LR(72d), 5-fold by DATE",
+   "post": "argmax",
+   "protocol": "5-fold leave-one-date-out",
+   "frames": 169728,
+   "metric": "frame accuracy",
+   "value": 0.730363,
+   "source": "R11 a1_trace.L4",
+   "comparable_group": "5-fold leave-one-date-out|frame accuracy",
+   "cross_metric_comparable": false
+  }
+ ],
+ "caliber_gap": {
+  "Align": {
+   "frame_fold": 0.8804401076168551,
+   "frame_pooled": 0.8710332721929669,
+   "seg_fold": 0.703414167635188,
+   "seg_pooled": 0.6669516887558786,
+   "frame_minus_seg": 0.17702593998166705
+  },
+  "Approach": {
+   "frame_fold": 0.9230010255705936,
+   "frame_pooled": 0.9350817969358608,
+   "seg_fold": 0.7355566833752153,
+   "seg_pooled": 0.7390791027154664,
+   "frame_minus_seg": 0.1874443421953783
+  },
+  "Grasp": {
+   "frame_fold": 0.9252385229857655,
+   "frame_pooled": 0.9202277911209801,
+   "seg_fold": 0.7957428977186669,
+   "seg_pooled": 0.7644048943270301,
+   "frame_minus_seg": 0.12949562526709857
+  },
+  "Lift": {
+   "frame_fold": 0.6765862140216072,
+   "frame_pooled": 0.6873679076572915,
+   "seg_fold": 0.6534329296492253,
+   "seg_pooled": 0.6528549772612431,
+   "frame_minus_seg": 0.023153284372381955
+  },
+  "Nudge": {
+   "frame_fold": 0.0021652832912306026,
+   "frame_pooled": 0.007233273056057866,
+   "seg_fold": 0.0,
+   "seg_pooled": 0.0,
+   "frame_minus_seg": 0.0021652832912306026
+  },
+  "Pull": {
+   "frame_fold": 0.8360605709951138,
+   "frame_pooled": 0.8825208484916326,
+   "seg_fold": 0.7599394501764176,
+   "seg_pooled": 0.7398047099368179,
+   "frame_minus_seg": 0.07612112081869615
+  },
+  "Push": {
+   "frame_fold": 0.13484442496320953,
+   "frame_pooled": 0.5532003759005951,
+   "seg_fold": 0.0711444312514552,
+   "seg_pooled": 0.25170068027210885,
+   "frame_minus_seg": 0.06369999371175433
+  },
+  "Release": {
+   "frame_fold": 0.6177880876260302,
+   "frame_pooled": 0.6301174795300819,
+   "seg_fold": 0.6733670727689316,
+   "seg_pooled": 0.6876790830945558,
+   "frame_minus_seg": -0.05557898514290138
+  },
+  "Twist": {
+   "frame_fold": 0.08002671677087371,
+   "frame_pooled": 0.6187144019528071,
+   "seg_fold": 0.060330695058964545,
+   "seg_pooled": 0.41009463722397477,
+   "frame_minus_seg": 0.019696021711909165
+  }
+ },
+ "note": "comparable_group 相同才可并列。per_class_f1（S4/R11 引用）是帧级逐类 F1，非段级；probe/A 的帧准确率与段级逐类均未缓存，标 UNKNOWN。"
+}

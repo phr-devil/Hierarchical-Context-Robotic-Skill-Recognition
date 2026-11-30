@@ -1,0 +1,93 @@
+{
+ "L1_lineage": {
+  "writer": "dev_revalidation_v1/prep_cache.py",
+  "emission_fn": "dev_common.sf_emission → _lr_fit_predict(StandardScaler + LogisticRegression)",
+  "lr_kw": {
+   "C": 1.0,
+   "class_weight": "balanced",
+   "solver": "lbfgs",
+   "max_iter": 2000,
+   "random_state": 0
+  },
+  "features": "G['ALL'] 单帧 72 维（SHORT 60 + FORCE 12），无 15 帧窗口、无法向 GRU 隐状态",
+  "fold": "17 折逐物体（test_frames = 该物体出现的全部情节），tr = ~is_bg & obj_label != o",
+  "consumers": [
+   "dev_evidence_v1/prior_sweep.py（τ 扫描 + Viterbi）",
+   "dev_timealign_v1/x6_decomp.py（三段判决复算）"
+  ],
+  "verdict": "0.8781 的模型是 SF-LR（不是 GRU，也不是 LODO-by-date 的 LR）"
+ },
+ "L2_replay": {
+  "0.00": {
+   "acc": 0.8182381000112028,
+   "seg_f1_fold_mean": 0.6410541152628637,
+   "seg_f1_fold_sd": 0.10405025396263717,
+   "identical_to_prior_sweep": null
+  },
+  "0.25": {
+   "acc": 0.8678899298942813,
+   "seg_f1_fold_mean": 0.689706381469424,
+   "seg_f1_fold_sd": 0.10372517624812888,
+   "identical_to_prior_sweep": true
+  },
+  "0.50": {
+   "acc": 0.8780903414484584,
+   "seg_f1_fold_mean": 0.7027076376749454,
+   "seg_f1_fold_sd": 0.10557972102967776,
+   "identical_to_prior_sweep": true
+  },
+  "0.75": {
+   "acc": 0.8730078242463193,
+   "seg_f1_fold_mean": 0.689559717057446,
+   "seg_f1_fold_sd": 0.1055666053917883,
+   "identical_to_prior_sweep": true
+  },
+  "1.00": {
+   "acc": 0.8651423045854683,
+   "seg_f1_fold_mean": 0.6719026259300174,
+   "seg_f1_fold_sd": 0.10328685793315409,
+   "identical_to_prior_sweep": null
+  }
+ },
+ "L3_identity": {
+  "acc_tau05": 0.8780903414484584,
+  "segf1_tau05": 0.7027076376749454,
+  "acc_tau1": 0.8651423045854683,
+  "segf1_tau1": 0.6719026259300174,
+  "claimed_acc_0p8781": 0.8781,
+  "claimed_segf1_0p7027": 0.7027,
+  "match_acc": true,
+  "match_segf1": true
+ },
+ "L4_alternatives": {
+  "decode_preds": {
+   "RAW": 0.7286277793173389,
+   "VIT": 0.8182381000112028,
+   "UNI": 0.7286277793173389,
+   "FLT": 0.8130376589760674
+  },
+  "oof_frames": {
+   "SF": 0.8651423045854683,
+   "R0re": 0.8816870183548446
+  },
+  "lodo_lr_argmax": 0.7303626979638009,
+  "lodo_lr_frames": 169728,
+  "sf_lr_emission_argmax": 0.7286277793173389,
+  "note": "0.8781 只出现在 τ=0.5+lag3 Viterbi 的重放；相邻的 0.7286（同模型纯 argmax）、0.7304（LODO-by-date 的 LR，另一帧集）与 0.7210（GRU A 臂 segF1）都不是它。"
+ },
+ "L5_frameset": {
+  "oof": 169601,
+  "annotated_lodo": 169728,
+  "diff": 127,
+  "n_object_folds": 17,
+  "n_bg_in_grid": 15723,
+  "grid": 185451,
+  "note": "169,601 = 17 个物体折的测试帧并集（每帧只属于一个折）；169,728 为全部标注帧（含 action 伪对象 127 帧）。"
+ },
+ "L6_fold_spread": {
+  "min": 0.41334418226200165,
+  "max": 0.8220436280137773,
+  "mean": 0.7027076376749454,
+  "sd": 0.10557972102967776
+ }
+}

@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: verify (${{ matrix.os }}, Python ${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.13"]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install from README instructions
+        shell: bash
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e .
+
+      - name: Environment and protocol sanity
+        shell: bash
+        run: python scripts/00_check_env.py
+
+      - name: Unit tests (dataset-free)
+        shell: bash
+        run: python -m pytest -q
+
+      - name: Verify published evidence
+        shell: bash
+        run: python scripts/95_verify_evidence.py
+
+      - name: Release checks
+        shell: bash
+        run: python scripts/97_release_check.py
