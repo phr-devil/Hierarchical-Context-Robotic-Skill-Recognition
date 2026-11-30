@@ -9,3 +9,7 @@
 
 *.h5   binary
 *.npz  binary
+
+# Evidence files must keep their original bytes: the freeze manifest hashes
+# were computed on those bytes, so no line-ending normalisation is allowed.
+evidence/** -text
